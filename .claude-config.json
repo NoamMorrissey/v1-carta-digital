@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "target": "claude-code",
+  "project": {
+    "id": "b77e731d-85f9-49d1-8c0c-85ab113c92e2",
+    "name": "V1. - Carta digital"
+  },
+  "generated_at": "2026-06-08T15:37:50.586Z",
+  "source_model": {
+    "gate3": {
+      "result": "PASS_WITH_WARNINGS",
+      "passed": 10,
+      "total": 12,
+      "can_continue_to_phase_4": true
+    },
+    "source_hashes": {
+      "constitution": "e368e621c59bc08afd187c2adf1e6a66",
+      "backlog": "33797caa811bbac26bf17e20773e27d6",
+      "translatability": "dd933913e483da2e54187e557eb55d4e",
+      "agent_briefs": "9d2e61a6730f5977f4546f97ba1e1ad8"
+    }
+  },
+  "subagents": [
+    "pm",
+    "ux",
+    "architect",
+    "qa",
+    "dev"
+  ],
+  "counts": {
+    "epics": 5,
+    "stories": 16,
+    "tasks": 70,
+    "acceptance_criteria": 40,
+    "validation_tasks": 19,
+    "constraints": 23,
+    "components": 5
+  }
+}
